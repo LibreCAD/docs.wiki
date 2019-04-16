@@ -18,14 +18,14 @@ Note: The standards are specifically for document contributions via GitHub using
 - Level 3 sub-sections (Architect’s Scale (SI), ... under Scale) are underlined with tildes (~~~~~).  These are the bottom level of the menu structure.
 - Level 4 sub-sections are underlined with grave accent (``````).  These do not appear in the menu structure.
 
-- Screen captures are created from a default install of LibreCAD to maintain consistency as that is what everyone will start with
+- Screen captures are created from a **default install** of LibreCAD to maintain consistency as that is what everyone will start with
    - A full screen capture is from a screen size of 1280x960
    - images are pngs
    - all images go in the "images" folder
 
 Table are formed using csv typically.  Complex table are done using gridline method (tedious at best, but more flexible - and problematic)
 
-NOTE: DO NOT ALTER EXISTING Level 1 or Level 2 SECTION NAMES or LABELS as these are used to create menu items or internal links.  Deviating from the standards may break things!!!
+**NOTE: DO NOT ALTER EXISTING Level 1 or Level 2 SECTION NAMES or LABELS as these are used to create menu items or internal links.  Deviating from the standards may break things!!!**
 
 More to follow as I think about what else I did....
 
