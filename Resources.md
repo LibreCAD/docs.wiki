@@ -1,0 +1,14 @@
+## Some helpful sites:
+
+### GitHub:
+   - https://help.github.com/en
+
+### restructuredtext:
+   - http://docutils.sourceforge.net/rst.html
+   - http://www.sphinx-doc.org/en/master/usage/restructuredtext/index.html
+   - https://thomas-cokelaer.info/tutorials/sphinx/rest_syntax.html
+
+### Writing Software Manuals:
+   - https://online-learning.com/five-tips-writing-user-manual/
+   - https://grammar.yourdictionary.com/grammar-rules-and-tips/tips-on-writing-user-manuals.html
+   - Search "Writing Software Manuals" for many other resources
