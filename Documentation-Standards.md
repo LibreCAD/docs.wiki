@@ -24,3 +24,5 @@ Note: The standards are specifically for document contributions via GitHub using
 
 More to follow as I think about what else I did....
 
+See the **Resources** page for more information and links.
+
