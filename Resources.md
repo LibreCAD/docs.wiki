@@ -8,6 +8,9 @@
    - http://www.sphinx-doc.org/en/master/usage/restructuredtext/index.html
    - https://thomas-cokelaer.info/tutorials/sphinx/rest_syntax.html
 
+### Types of Documentation
+   - https://www.divio.com/blog/documentation/
+
 ### Writing Software Manuals:
    - https://online-learning.com/five-tips-writing-user-manual/
    - https://grammar.yourdictionary.com/grammar-rules-and-tips/tips-on-writing-user-manuals.html
