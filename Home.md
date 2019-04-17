@@ -1,3 +1,7 @@
+# LibreCAD's Documentation Wiki
+
+This wiki provides information to individuals that want to contribute to LibreCAD's documentation.  Currently the documentation consists of the **User Manual** (Maintained on GitHub, hosted on [Read the Docs](https://librecad.readthedocs.io/en/latest/)) and Tutorials (hosted on the [LibreCAD wiki](https://wiki.librecad.org/index.php?title=Main_Page)).
+
 # How to Contribute
 
 There are a few ways to contribute to the **LibreCAD Manual**, in order of difficulty:
@@ -5,4 +9,4 @@ There are a few ways to contribute to the **LibreCAD Manual**, in order of diffi
 * via the wiki (supports images and some layout - as above)
 * restructuredtext via github (difficult - need to know git, github, markup language (restructuredtext), the documentation and writing standards)
 
-See the **Documentation Standards** for more details.
+More information and resources are provided in the section shown on the right.
