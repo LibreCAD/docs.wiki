@@ -12,6 +12,7 @@
    - https://www.divio.com/blog/documentation/
 
 ### Writing Software Manuals:
+   - https://www.sitepoint.com/writing-software-documentation/
    - https://online-learning.com/five-tips-writing-user-manual/
    - https://grammar.yourdictionary.com/grammar-rules-and-tips/tips-on-writing-user-manuals.html
    - Search "Writing Software Manuals" for many other resources
