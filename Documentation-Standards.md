@@ -16,23 +16,11 @@ Note: The standards are specifically for document contributions via GitHub using
    - images are pngs
    - all images go in the "images" folder
 
-Table are formed using csv typically.  Complex table are done using gridline method (tedious at best, but more flexible - and problematic)
+- Table are formed using csv typically.  Complex table are done using gridline method (tedious at best, but more flexible - and problematic)
+
+- Menu paths are shown in italics and levels are separated with -> (dash + greater than sign), eg. *File -> New*.
 
 **NOTE: DO NOT ALTER EXISTING Level 1 or Level 2 SECTION NAMES or LABELS as these are used to create menu items or internal links.  Deviating from the standards may break things!!!**
 
 More to follow as I think about what else I did....
 
-## Some helpful sites:
-
-### GitHub:
-   - https://help.github.com/en
-
-### restructuredtext:
-   - http://docutils.sourceforge.net/rst.html
-   - http://www.sphinx-doc.org/en/master/usage/restructuredtext/index.html
-   - https://thomas-cokelaer.info/tutorials/sphinx/rest_syntax.html
-
-### Writing Software Manuals:
-   - https://online-learning.com/five-tips-writing-user-manual/
-   - https://grammar.yourdictionary.com/grammar-rules-and-tips/tips-on-writing-user-manuals.html
-   - Search "Writing Software Manuals" for many other resources
