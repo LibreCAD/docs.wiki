@@ -13,4 +13,14 @@ There are a few ways to contribute to the **LibreCAD Manual**, in order of diffi
 * via the wiki (Intermediate - supports images and some layout.  Leave it to the authors / editors to sort out the formating and integration.)
 * restructuredtext via github (Difficult - need to know git, github, markup language (restructuredtext), the documentation and writing standards.)
 
+## How to Write a Manual
+
+There are a few things that need to be kept in mind when writing user manuals.  There are many resources available on the web that will provide more infoirmation, but some of the common themes that appear often are:
+* Use "active voice"
+* Establish standards
+* Write clear instructions for a *user*
+* Be detailed - brief and concise
+
+Also one more thing to keep in mind - the manual is for LibreCAD.  There are many related topics, such as drafting (draughting), architecture, etc.  It is always tempting to add additional subjects for a greater understanding, but the manual provides the information on how to apply the tool to the task, and not the task itself.  Essentially, a line needs to be drawn (no pun intended).
+
 More information and resources are provided in the section shown on the right.
