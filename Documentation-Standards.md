@@ -1,8 +1,8 @@
 Note: The standards are specifically for document contributions via GitHub using the "restructuredstext" (markup language supported by "Read the Docs", RtD).  The RtD LibreCAD doc site has configured to in a particular way, so following these standards is important.  If these standards are not maintained it could break the site or make it more difficult to support revisions.
 
-- The structure (layout / sections) of the site have been established. New sections would need to fall into on of the existing top-level section (About, Getting started, etc).  See User Manual.  If a new section is required, it can be discussed on this forum.
-- Each top-level section contains a sub-index (index.rst).  The top-level section and the sub-index combines to form the menu structure seen on the left side of the web page and index in the other forms (epub, pdf).
-- Level 1 sections (Drawing Setup, Blocks, ...) are contained in a single restructured text file (.rst).  These are linked to the index.rst file.  Each file contains:
+- The structure (layout / sections) of the site have been established. New sections would need to fall into one of the existing top-level section (About, Getting started, etc).  If a new section is required, it can be discussed on the forum or on Zulip chat
+- Each top-level section is in its own directory that contains a sub-index (index.rst).  The top-level section and the sub-index combines to form the menu structure seen on the left side of the web page and index in the other forms (epub, pdf).
+- Level 1 sections (Drawing Setup, Blocks, ...) are contained in a single *restructuredtext* file (.rst).  These are linked to the index.rst file.  Each file contains:
    - a label identifying the version of LibreCAD  (.. User Manual, LibreCAD v2.2.x)
    - a section heading underlined with equal signs (====).  Note: There can be only one Level 1 section heading per file and it needs to be at the top of the file.
    - a label preceeding the section heading (..section-name:)
@@ -16,7 +16,7 @@ Note: The standards are specifically for document contributions via GitHub using
    - images are pngs
    - all images go in the "images" folder
 
-- Table are formed using csv typically.  Complex table are done using gridline method (tedious at best, but more flexible - and problematic)
+- Table are formed using csv typically.  Complex tables are done using gridline method (tedious at best, but more flexible - and problematic)
 
 - Menu paths are shown in italics and levels are separated with -> (dash + greater than sign), eg. *File -> New*.
 
