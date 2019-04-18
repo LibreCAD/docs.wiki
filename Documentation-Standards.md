@@ -16,7 +16,7 @@ Note: The standards are specifically for document contributions via GitHub using
    - images are pngs
    - all images go in the "images" folder
 
-- Table are formed using csv typically.  Complex tables are done using gridline method (tedious at best, but more flexible - and problematic)
+- Table are typically formed using "csv".  Complex tables are formed using the gridline method (tedious at best, but more flexible - and problematic).
 
 - Menu paths are shown in bold and levels are separated with -> (dash + greater than sign), eg. **File -> New**.
 
