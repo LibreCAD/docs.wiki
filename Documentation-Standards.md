@@ -18,7 +18,7 @@ Note: The standards are specifically for document contributions via GitHub using
 
 - Table are formed using csv typically.  Complex tables are done using gridline method (tedious at best, but more flexible - and problematic)
 
-- Menu paths are shown in italics and levels are separated with -> (dash + greater than sign), eg. *File -> New*.
+- Menu paths are shown in bold and levels are separated with -> (dash + greater than sign), eg. **File -> New**.
 
 **NOTE: DO NOT ALTER EXISTING Level 1 or Level 2 SECTION NAMES or LABELS as these are used to create menu items or internal links.  Deviating from the standards may break things!!!**
 
