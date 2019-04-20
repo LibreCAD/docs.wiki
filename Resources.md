@@ -6,6 +6,8 @@
 ### restructuredtext:
    - http://docutils.sourceforge.net/rst.html
    - http://www.sphinx-doc.org/en/master/usage/restructuredtext/index.html
+   - https://rest-sphinx-memo.readthedocs.io/en/latest/ReST.html
+   - https://aert-notes-dev.readthedocs.io/en/latest/content/rest/
    - https://thomas-cokelaer.info/tutorials/sphinx/rest_syntax.html
 
 ### Types of Documentation
