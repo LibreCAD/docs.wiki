@@ -27,7 +27,5 @@ Note: The standards are specifically for document contributions via GitHub using
 
 **NOTE: DO NOT ALTER EXISTING Level 1 or Level 2 SECTION NAMES or LABELS as these are used to create menu items or internal links.  Deviating from the standards may break things!!!**
 
-More to follow as I think about what else I did....
-
 See the **Resources** page for more information and links.
 
