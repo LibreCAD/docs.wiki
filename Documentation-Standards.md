@@ -21,7 +21,7 @@ Note: The standards are specifically for document contributions via GitHub using
 
 - Menu paths are shown in bold and levels are separated with -> (dash + greater than sign), eg. **File -> New**.
 
-- Links with in the text can be included to navigate the manual:
+- Links within the text can be included to navigate the manual:
    - Internal links can be embedded in the text, e.g. ``` :ref:`User Guide <guides>` ```
    - External links should show the complete URL following the text, e.g. ``` `librecad.org <http://librecad.org>`_ ```
 
