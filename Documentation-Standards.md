@@ -10,6 +10,7 @@ Note: The standards are specifically for document contributions via GitHub using
    - a label preceeding the sub-section heading (..section-name:)
 - Level 3 sub-sections (Architect’s Scale (SI), ... under Scale) are underlined with tildes (~~~~~).  These are the bottom level of the menu structure.
 - Level 4 sub-sections are underlined with grave accent (``````).  These do not appear in the menu structure.
+- If additioanl sub-sections are required, underlined with caret (^^^^^), plus (+++++) and then hash (#####).  These do not appear in the menu structure.
 
 - Screen captures are created from a **default install** of LibreCAD to maintain consistency as that is what everyone will start with
    - A full screen capture is from a screen size of 1280x960
@@ -19,6 +20,10 @@ Note: The standards are specifically for document contributions via GitHub using
 - Tables are typically formed using the "csv" method.  Complex tables are formed using the gridline method (tedious at best, but more flexible - and problematic).
 
 - Menu paths are shown in bold and levels are separated with -> (dash + greater than sign), eg. **File -> New**.
+
+- Links with in the text can be included to navigate the manual:
+   - Internal links can be embedded in the text, e.g. ` :ref:`User Guide <guides>` `
+   - External links should show the complete URL following the text, e.g. ` `librecad.org <http://librecad.org>`_ `
 
 **NOTE: DO NOT ALTER EXISTING Level 1 or Level 2 SECTION NAMES or LABELS as these are used to create menu items or internal links.  Deviating from the standards may break things!!!**
 
