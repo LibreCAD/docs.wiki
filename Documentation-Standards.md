@@ -1,6 +1,23 @@
 Note: The standards are specifically for document contributions via GitHub using the "restructuredstext" (markup language supported by "Read the Docs", RtD).  The RtD LibreCAD doc site has configured to in a particular way, so following these standards is important.  If these standards are not maintained it could break the site or make it more difficult to support revisions.
 
-- The structure (layout / sections) of the site have been established. New sub-sections would need to fall into one of the existing top-level sections (About, Getting started, etc).  If a new section is required, it can be discussed on the forum or on Zulip chat
+- The structure (layout / sections) of the site have been established. New sub-sections would need to fall into one of the existing top-level sections (About, Getting started, etc).  If a new section is required, it can be discussed on the forum or on Zulip chat.  The current structure is:
+
+```
+   - (root) /
+      - about/
+      - appx/
+      - _build/
+      - getstart/
+      - guides/
+      - images/
+         - fonts/   (Screen captures of all the LibreCAD standard fonts.)
+         - hatch/   (Screen captures of all the LibreCAD standard hatches patterns.)
+         - icons/   (The LibreCAD icons from the source code.)
+         - toolOptions/   (Screen captures of the "Tool Options" toolbars.)
+      - ref
+      - _statiuc
+      - _template
+```
 - Each top-level section is in its own directory that contains a sub-index (index.rst).  The top-level section and the sub-index combines to form the menu structure seen on the left side of the web page and index in the other forms (epub, pdf).
 - Level 1 sections (Drawing Setup, Blocks, ...) are contained in a single *restructuredtext* file (.rst).  These are linked to the index.rst file.  Each file contains:
    - a label identifying the version of LibreCAD  (.. User Manual, LibreCAD v2.2.x)
@@ -16,12 +33,7 @@ Note: The standards are specifically for document contributions via GitHub using
    - A full screen capture is from a screen size of 1280x960.
    - Screen capature and images are pngs.
    - Use the **svg** icons when possible (png when there is no svg equivalent.
-   - All images go in the "images" directory or sub-directories:
-
-      - /fonts   (Screen captures of all the LibreCAD standard fonts.)
-      - /hatch   (Screen captures of all the LibreCAD standard hatches patterns.)
-      - /icons   (The LibreCAD icons from the source code.)
-      - /toolOptions   (Screen captures of the "Tool Options" toolbars.)
+   - All images go in the "images" directory or sub-directories (see structure above)
 
 - Tables are typically formed using the "csv" method.  Complex tables are formed using the gridline method (tedious at best, but more flexible - and problematic).
 - The table require the ":class: fix-table" directive, otherwise the table do not appear correctly in HTML.
