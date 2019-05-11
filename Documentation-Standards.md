@@ -13,11 +13,18 @@ Note: The standards are specifically for document contributions via GitHub using
 - If additioanl sub-sections are required, underlined with caret (^^^^^), plus (+++++) and then hash (#####).  These do not appear in the menu structure.
 
 - Screen captures are created from a **default install** of LibreCAD to maintain consistency as that is what everyone will start with
-   - A full screen capture is from a screen size of 1280x960
-   - images are pngs
-   - all images go in the "images" folder
+   - A full screen capture is from a screen size of 1280x960.
+   - Screen capature and images are pngs.
+   - Use the **svg** icons when possible (png when there is no svg equivalent.
+   - All images go in the "images" directory or sub-directories:
+
+      - /fonts   (Screen captures of all the LibreCAD standard fonts.)
+      - /hatch   (Screen captures of all the LibreCAD standard hatches patterns.)
+      - /icons   (The LibreCAD icons from the source code.)
+      - /toolOptions   (Screen captures of the "Tool Options" toolbars.)
 
 - Tables are typically formed using the "csv" method.  Complex tables are formed using the gridline method (tedious at best, but more flexible - and problematic).
+- The table require the ":class: fix-table" directive, otherwise the table do not appear correctly in HTML.
 
 - Menu paths are shown in bold and levels are separated with -> (dash + greater than sign), eg. **File -> New**.
 
