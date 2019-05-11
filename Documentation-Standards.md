@@ -3,20 +3,20 @@ Note: The standards are specifically for document contributions via GitHub using
 - The structure (layout / sections) of the site have been established. New sub-sections would need to fall into one of the existing top-level sections (About, Getting started, etc).  If a new section is required, it can be discussed on the forum or on Zulip chat.  The current structure is:
 
 ```
-   - (root) /
-      - about/
-      - appx/
-      - _build/
-      - getstart/
-      - guides/
-      - images/
-         - fonts/   (Screen captures of all the LibreCAD standard fonts.)
-         - hatch/   (Screen captures of all the LibreCAD standard hatches patterns.)
-         - icons/   (The LibreCAD icons from the source code.)
+   - (root) /             (Base directory for all documentation files and RtD configuration.)
+      - about/            ("About" section of the User Manual.)
+      - appx/             ("Appendics" section of the User Manual.)
+      - _build/           (RtD directory - do not alter / delete.)
+      - getstart/         ("Getting Started" section of the User Manual.)
+      - guides/           ("About" section of the User Manual.)
+      - images/           (Screen captures and other images.)
+         - fonts/         (Screen captures of all the LibreCAD standard fonts.)
+         - hatch/         (Screen captures of all the LibreCAD standard hatches patterns.)
+         - icons/         (The LibreCAD icons from the source code.)
          - toolOptions/   (Screen captures of the "Tool Options" toolbars.)
-      - ref
-      - _statiuc
-      - _template
+      - ref               ("Reference" section of the User Manual.)
+      - _static           (RtD directory - do not alter / delete.)
+      - _template         (RtD directory - do not alter / delete.)
 ```
 - Each top-level section is in its own directory that contains a sub-index (index.rst).  The top-level section and the sub-index combines to form the menu structure seen on the left side of the web page and index in the other forms (epub, pdf).
 - Level 1 sections (Drawing Setup, Blocks, ...) are contained in a single *restructuredtext* file (.rst).  These are linked to the index.rst file.  Each file contains:
