@@ -1,8 +1,10 @@
-# LibreCAD's Documentation Wiki
+# LibreCAD's User Manual Documentation Wiki
 
-This wiki provides information to individuals that want to contribute to LibreCAD's documentation.  Currently the documentation consists of the **User Manual** (maintained on GitHub, hosted on [Read the Docs](https://librecad.readthedocs.io/en/latest/)) and Tutorials (hosted on the [LibreCAD wiki](https://wiki.librecad.org/index.php?title=Main_Page)).
+This wiki provides information to individuals that want to contribute to LibreCAD's **User Manual** (maintained on GitHub, hosted on [Read the Docs](https://librecad.readthedocs.io/en/latest/)).  The User Manual is focused on the features and functions of LibreCAD, and end-user operations.
 
-**Read the Docs** (RtD) provides free hosting for open source projects, is well connected with github (our source code provider) and supports different offline output formats.  In addition to the online version we can automatically create PDF or eBook for example. And all of this for different versions!
+Additional user documentation can be found on the [LibreCAD wiki](https://wiki.librecad.org/); Tutorials, parts libraries, etc. and [developers' wiki](https://github.com/LibreCAD/LibreCAD/wiki); tools, coding standards, etc.
+
+**Read the Docs** (RtD) provides free hosting for open source projects, is well connected with GitHub (our source code provider) and supports different offline formats.  In addition to the online version we can automatically create PDF or eBook for example. And all of this for different versions!
 
 RtD uses a documentation generator, called Sphinx, which uses an advanced markup language (*restructuredtext* - See the Resources page).  The environment may seem daunting, but there are a variety of ways to contrbute without having to understand the environment or learn a new markup language.
 
@@ -20,7 +22,7 @@ There are different types of documentation (see the Resources page for more deta
 * How-to guides (Getting Started, User Guides)
 * Reference
 
-Turorials are not included in the User Manual, but are available on the LibreCAD wiki. 
+Turorials are not included in the User Manual, but are available on the [LibreCAD wiki](https://wiki.librecad.org/index.php?title=Tutorials). 
 
 ## How to Write a Manual
 
