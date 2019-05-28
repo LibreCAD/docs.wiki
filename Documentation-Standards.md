@@ -1,5 +1,6 @@
 Note: The standards are specifically for document contributions via GitHub using the "restructuredstext" (markup language supported by "Read the Docs", RtD).  The RtD LibreCAD doc site has configured to in a particular way, so following these standards is important.  If these standards are not maintained it could break the site or make it more difficult to support revisions.
 
+## Structure / Layout
 - The structure (layout / sections) of the site have been established. New sub-sections would need to fall into one of the existing top-level sections (About, Getting started, etc).  If a new section is required, it can be discussed on the forum or on Zulip chat.  The current structure is:
 
 ```
@@ -18,6 +19,7 @@ Note: The standards are specifically for document contributions via GitHub using
       - _static           (RtD directory - do not alter / delete.)
       - _template         (RtD directory - do not alter / delete.)
 ```
+### Defining Headings / Levels
 - Each top-level section is in its own directory that contains a sub-index (index.rst).  The top-level section and the sub-index combines to form the menu structure seen on the left side of the web page and index in the other forms (epub, pdf).
 - Level 1 sections (Drawing Setup, Blocks, ...) are contained in a single *restructuredtext* file (.rst).  These are linked to the index.rst file.  Each file contains:
    - a label identifying the version of LibreCAD  (.. User Manual, LibreCAD v2.2.x)
@@ -29,15 +31,20 @@ Note: The standards are specifically for document contributions via GitHub using
 - Level 4 sub-sections are underlined with grave accent (``````).  These do not appear in the menu structure.
 - If additioanl sub-sections are required, underlined with caret (^^^^^), plus (+++++) and then hash (#####).  These do not appear in the menu structure.
 
-- Screen captures are created from a **default install** of LibreCAD to maintain consistency as that is what everyone will start with
+## Images / Screen Captures
+- Screen captures are created from a **default install** of LibreCAD to maintain consistency as that is what everyone will start with.
    - A full screen capture is from a screen size of 1280x960.
-   - Screen capature and images are pngs.
+   - The default colors should be used, e.g. black for the *Drawing Window* background
+      - In some cases an aternate color maybe necessary for clarity.  Use 75% grey (#bfbfbf)
+   - Screen captures and images are to be pngs.
    - Use the **svg** icons when possible (png when there is no svg equivalent.
    - All images go in the "images" directory or sub-directories (see structure above)
 
+## Tables
 - Tables are typically formed using the "csv" method.  Complex tables are formed using the gridline method (tedious at best, but more flexible - and problematic).
 - The table require the ":class: fix-table" directive, otherwise the table do not appear correctly in HTML.
 
+## Other
 - Menu paths are shown in bold and levels are separated with -> (dash + greater than sign), eg. **File -> New**.
 
 - Links within the text can be included to navigate the manual:
