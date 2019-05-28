@@ -2,7 +2,7 @@
 
 This wiki provides information to individuals that want to contribute to LibreCAD's **User Manual** (maintained on GitHub, hosted on [Read the Docs](https://librecad.readthedocs.io/en/latest/)).  The User Manual is focused on the features and functions of LibreCAD, and end-user operations.
 
-Additional user documentation can be found on the [LibreCAD wiki](https://wiki.librecad.org/); Tutorials, parts libraries, etc. and [developers' wiki](https://github.com/LibreCAD/LibreCAD/wiki); tools, coding standards, etc.
+Additional user documentation can be found on the [LibreCAD wiki](https://wiki.librecad.org/); Tutorials, parts libraries, etc. and [developers' wiki](https://github.com/LibreCAD/LibreCAD/wiki); tools, coding standards, compiling instructions, etc.
 
 **Read the Docs** (RtD) provides free hosting for open source projects, is well connected with GitHub (our source code provider) and supports different offline formats.  In addition to the online version we can automatically create PDF or eBook for example. And all of this for different versions!
 
