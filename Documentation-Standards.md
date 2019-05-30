@@ -35,7 +35,7 @@ Note: The standards are specifically for document contributions via GitHub using
 - Screen captures are created from a **default install** of LibreCAD to maintain consistency as that is what everyone will start with.
    - A full screen capture is from a screen size of 1280x960.
    - The default colors should be used, e.g. black for the *Drawing Window* background
-      - In some cases an aternate color maybe necessary for clarity.  Use 75% grey (#bfbfbf)
+      - In some cases an aternate color maybe necessary for clarity.  Use 85% grey (#d9d9d9)
    - Screen captures and images are to be pngs.
    - Use the **svg** icons when possible (png when there is no svg equivalent.
    - All images go in the "images" directory or sub-directories (see structure above)
