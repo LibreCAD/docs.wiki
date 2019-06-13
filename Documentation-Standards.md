@@ -29,7 +29,7 @@ Note: The standards are specifically for document contributions via GitHub using
    - a label preceeding the sub-section heading (..section-name:)
 - Level 3 sub-sections (Architect’s Scale (SI), ... under Scale) are underlined with tildes (~~~~~).  These are the bottom level of the menu structure.
 - Level 4 sub-sections are underlined with grave accent (``````).  These do not appear in the menu structure.
-- If additioanl sub-sections are required, underlined with caret (^^^^^), plus (+++++) and then hash (#####).  These do not appear in the menu structure.
+- If additional sub-sections are required, underlined with caret (^^^^^), plus (+++++) and then hash (#####).  These do not appear in the menu structure.
 
 ## Images / Screen Captures
 - Screen captures are created from a **default install** of LibreCAD to maintain consistency as that is what everyone will start with.
