@@ -44,11 +44,12 @@ Note: The standards are specifically for document contributions via GitHub using
 - Tables are typically formed using the "csv" method.  Complex tables are formed using the gridline method (tedious at best, but more flexible - and problematic).
 - The table require the ":class: fix-table" directive, otherwise the table do not appear correctly in HTML.
 
-## Other
+## Labels and Other
 - Menu paths are shown in bold and levels are separated with -> (dash + greater than sign), eg. **File -> New**.
-- Dialogue box titles are shown in **bold** with matching case
-- Dialogue box labels are enclosed in quotes "  " with matching case
-- Tab titles are enclosed in quotes "  " with matching case
+- Dialogue box titles are shown in **bold** with matching case.
+- Dialogue box labels are enclosed in quotes "  " with matching case.
+- Tab titles are enclosed in quotes "  " with matching case.
+- Button labels are enclosed in quotes "  " with matching case.
 
 - Links within the text can be included to navigate the manual:
    - Internal links can be embedded in the text, e.g. ``` :ref:`User Guide <guides>` ```
