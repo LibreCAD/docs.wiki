@@ -3,6 +3,10 @@
 ### GitHub:
    - https://help.github.com/en
 
+### Read the Docs:
+   - https://readthedocs.org/
+   - https://docs.readthedocs.io/en/stable/intro/getting-started-with-sphinx.html
+
 ### restructuredtext:
    - http://docutils.sourceforge.net/rst.html
    - http://www.sphinx-doc.org/en/master/usage/restructuredtext/index.html
