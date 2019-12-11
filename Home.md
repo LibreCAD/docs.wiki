@@ -26,7 +26,7 @@ Turorials are not included in the User Manual, but are available on the [LibreCA
 
 ## How to Write a Manual
 
-There are a few things that need to be kept in mind when writing user manuals.  There are many resources available on the web that will provide more infoirmation, but some of the common themes that appear often are:
+There are a few things that need to be kept in mind when writing user manuals.  There are many resources available on the web that will provide more information, but some of the common themes that appear often are:
 * Use "active voice"
 * Establish standards
 * Write clear instructions for a *user*
