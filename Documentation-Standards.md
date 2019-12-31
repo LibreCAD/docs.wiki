@@ -33,7 +33,7 @@ Note: The standards are specifically for document contributions via GitHub using
 
 ## Images / Screen Captures
 - Screen captures are created from a **default install** of LibreCAD to maintain consistency as that is what everyone will start with.
-   - A full screen capture is from a screen size of 1280x960.
+   - A full screen capture is from a screen size of 1280x960 as it provides an appropriate resolution and aspect ratio for both the on-line version and when printing.
    - Use LC's default colors for the "Graphic Colors" (Snap Indicator, Grid Color, etc.)
       - Use 85% grey (#d9d9d9) for the drawing window "Background" instead of the default "Black" as it provides better images on-line and for printing.
       - Change the background color on the "Appearance" tab of the "Application Preferences" dialog.  Select "Options" -> "Application Preferences" on the menubar.
