@@ -52,6 +52,11 @@ Note: The standards are specifically for document contributions via GitHub using
 - Tab titles are enclosed in quotes "  " with matching case.
 - Button labels are enclosed in quotes "  " with matching case.
 
+## Keyboard Commands
+- Key presses are designated with the **key label** enclosed with square parentheses: [ ].
+- Key combinations are shown with a "+" between keys, e.g. [Ctrl]+[C].
+
+## Linking
 - Links within the text can be included to navigate the manual:
    - Internal links can be embedded in the text, e.g. ``` :ref:`User Guide <guides>` ```
    - External links should show the complete URL following the text, e.g. ``` `librecad.org <http://librecad.org>`_ ```
