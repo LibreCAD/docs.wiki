@@ -22,7 +22,7 @@ There are different types of documentation (see the Resources page for more deta
 * How-to guides (Getting Started, User Guides)
 * Reference
 
-Turorials are not included in the User Manual, but are available on the [LibreCAD wiki](https://wiki.librecad.org/index.php?title=Tutorials). 
+Tutorials are not included in the User Manual, but are available on the [LibreCAD wiki](https://wiki.librecad.org/index.php?title=Tutorials). 
 
 ## How to Write a Manual
 
