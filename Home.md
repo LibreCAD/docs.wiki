@@ -14,6 +14,7 @@ There are a few ways to contribute to the **LibreCAD Manual**, in order of diffi
 * simple text via the forum or email (Easiest - leave it to the authors / editors to sort out the formating and integration.)
 * via the wiki (Intermediate - supports images and some layout.  Leave it to the authors / editors to sort out the formating and integration.)
 * restructuredtext via github (Difficult - need to know git, github, markup language (restructuredtext), the documentation and writing standards.)
+* Submitting an "Issues" request via github.
 
 ## Types of Documentation
 
