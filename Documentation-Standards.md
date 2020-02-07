@@ -31,15 +31,19 @@ Note: The standards are specifically for document contributions via GitHub using
 - Level 4 sub-sections are underlined with grave accent (``````).  These do not appear in the menu structure.
 - If additional sub-sections are required, underlined with caret (^^^^^), plus (+++++) and then hash (#####).  These do not appear in the menu structure.
 
-## Images / Screen Captures
+## Screen Captures
 - Screen captures are created from a **default install** of LibreCAD to maintain consistency as that is what everyone will start with.
    - A full screen capture is from a screen size of 1280x960 as it provides an appropriate resolution and aspect ratio for both the on-line version and when printing.
    - Use LC's default colors for the "Graphic Colors" (Snap Indicator, Grid Color, etc.)
       - Use 85% grey (#d9d9d9) for the drawing window "Background" instead of the default "Black" as it provides better images on-line and for printing.
       - Change the background color on the "Appearance" tab of the "Application Preferences" dialog.  Select "Options" -> "Application Preferences" on the menubar.
-   - Screen captures and images are to be pngs.
+   - Screen captures and drawing images are to be pngs.
    - Use the **svg** icons when possible (png when there is no svg equivalent.
    - All images go in the "images" directory or sub-directories (see structure above)
+
+## Illustrations
+- Illustration are to be pngs.
+- Background color for illustrations is white.  Object color is black and text is dark green (color code to follow).
 
 ## Tables
 - Tables are typically formed using the "csv" method.  Complex tables are formed using the gridline method (tedious at best, but more flexible - and problematic).
