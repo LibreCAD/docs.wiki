@@ -31,7 +31,10 @@ Note: The standards are specifically for document contributions via GitHub using
 - Level 4 sub-sections are underlined with grave accent (``````).  These do not appear in the menu structure.
 - If additional sub-sections are required, underlined with caret (^^^^^), plus (+++++) and then hash (#####).  These do not appear in the menu structure.
 
-## Screen Captures
+## Content Page Width
+The page width inherited from RtD / Sphinx is 768px (800 px?).  All content needs to fit within this limitation.  Left and right margins are ?? pixels, reducing the effecting content are to ?? pixels.
+
+### Screen Captures
 - Screen captures are created from a **default install** of LibreCAD to maintain consistency as that is what everyone will start with.
    - A full screen capture is from a screen size of 1280x960 as it provides an appropriate resolution and aspect ratio for both the on-line version and when printing.
    - Use LC's default colors for the "Graphic Colors" (Snap Indicator, Grid Color, etc.)
@@ -41,11 +44,11 @@ Note: The standards are specifically for document contributions via GitHub using
    - Use the **svg** icons when possible (png when there is no svg equivalent.
    - All images go in the "images" directory or sub-directories (see structure above)
 
-## Illustrations
+### Illustrations
 - Illustration are to be pngs.
 - Background color for illustrations is white.  Object color is black and text is dark green (color code to follow).
 
-## Tables
+### Tables
 - Tables are typically formed using the "csv" method.  Complex tables are formed using the gridline method (tedious at best, but more flexible - and problematic).
 - The table require the ":class: fix-table" directive, otherwise the table do not appear correctly in HTML.
 
