@@ -37,12 +37,15 @@ The page width inherited from RtD / Sphinx is 768px (800 px?).  All content need
 ### Screen Captures
 - Screen captures are created from a **default install** of LibreCAD to maintain consistency as that is what everyone will start with.
    - A full screen capture is from a screen size of 1280x960 as it provides an appropriate resolution and aspect ratio for both the on-line version and when printing.
+      - Images need to be scaled to fit (~700px).
    - Use LC's default colors for the "Graphic Colors" (Snap Indicator, Grid Color, etc.)
       - Use 85% grey (#d9d9d9) for the drawing window "Background" instead of the default "Black" as it provides better images on-line and for printing.
       - Change the background color on the "Appearance" tab of the "Application Preferences" dialog.  Select "Options" -> "Application Preferences" on the menubar.
    - Screen captures and drawing images are to be pngs.
-   - Use the **svg** icons when possible (png when there is no svg equivalent.
-   - All images go in the "images" directory or sub-directories (see structure above)
+      - When possible, native resolution should be used to avoid the need to scale.
+      - When greater detail is required, larger images can be used and scaled accordingly.  Images are be 'zoomed' when clicked on.
+   - Use the **svg** icons when possible (png when there is no svg equivalent).
+   - All images go in the "images" directory or sub-directories (see structure above).
 
 ### Illustrations
 - Illustration are to be pngs.
