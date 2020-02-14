@@ -32,7 +32,7 @@ Note: The standards are specifically for document contributions via GitHub using
 - If additional sub-sections are required, underlined with caret (^^^^^), plus (+++++) and then hash (#####).  These do not appear in the menu structure.
 
 ## Content Page Width
-The page width inherited from RtD / Sphinx is 768px (800 px?).  All content needs to fit within this limitation.  Left and right margins are ?? pixels, reducing the effecting content are to ?? pixels.
+The page width inherited from RtD / Sphinx is 800 px.  All content needs to fit within this limitation.  Left and right margins are 16 pixels, reducing the effecting content are to 768px pixels.
 
 ### Screen Captures
 - Screen captures are created from a **default install** of LibreCAD to maintain consistency as that is what everyone will start with.
