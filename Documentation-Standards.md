@@ -34,7 +34,7 @@ Note: The standards are specifically for document contributions via GitHub using
 ## Content Page Width
 The page width inherited from RtD / Sphinx is 800 px.  All content needs to fit within this limitation.  Left and right margins are 16 pixels, reducing the effecting content are to 768px pixels.
 
-### Screen Captures
+### Images - Screen Captures
 - Screen captures are created from a **default install** of LibreCAD to maintain consistency as that is what everyone will start with.
    - A full screen capture is from a screen size of 1280x960 as it provides an appropriate resolution and aspect ratio for both the on-line version and when printing.
       - Images need to be scaled to fit (~700px).
@@ -47,7 +47,11 @@ The page width inherited from RtD / Sphinx is 800 px.  All content needs to fit 
    - Use the **svg** icons when possible (png when there is no svg equivalent).
    - All images go in the "images" directory or sub-directories (see structure above).
 
-### Illustrations
+## Images - Icons
+- Icons embedded in text are to have a height of 18px and a prorportional width (typ. 18 px).
+- Icons in tables are to be 24px in height and a prorportional width (typ. 24 px).
+
+### Images - Illustrations
 - Illustration are to be pngs.
 - Background color for illustrations is white.  Object color is black and text is dark green (color code to follow).
 
