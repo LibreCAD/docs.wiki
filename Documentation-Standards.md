@@ -19,6 +19,8 @@ Note: The standards are specifically for document contributions via GitHub using
       - _static           (RtD directory - do not alter / delete.)
       - _template         (RtD directory - do not alter / delete.)
 ```
+## Content
+
 ### Defining Headings / Levels
 - Each top-level section is in its own directory that contains a sub-index (index.rst).  The top-level section and the sub-index combines to form the menu structure seen on the left side of the web page and index in the other forms (epub, pdf).
 - Level 1 sections (Drawing Setup, Blocks, ...) are contained in a single *restructuredtext* file (.rst).  These are linked to the index.rst file.  Each file contains:
@@ -31,7 +33,7 @@ Note: The standards are specifically for document contributions via GitHub using
 - Level 4 sub-sections are underlined with grave accent (``````).  These do not appear in the menu structure.
 - If additional sub-sections are required, underlined with caret (^^^^^), plus (+++++) and then hash (#####).  These do not appear in the menu structure.
 
-## Content Page Width
+### Page Width
 The page width inherited from RtD / Sphinx is 800 px.  All content needs to fit within this limitation.  Left and right margins are 16 pixels, reducing the effecting content are to 768px pixels.
 
 ### Images - Screen Captures
@@ -47,7 +49,7 @@ The page width inherited from RtD / Sphinx is 800 px.  All content needs to fit 
    - Use the **svg** icons when possible (png when there is no svg equivalent).
    - All images go in the "images" directory or sub-directories (see structure above).
 
-## Images - Icons
+### Images - Icons
 - Icons embedded in text are to have a height of 18px and a prorportional width (typ. 18 px).
 - Icons in tables are to be 24px in height and a prorportional width (typ. 24 px).
 
@@ -57,9 +59,13 @@ The page width inherited from RtD / Sphinx is 800 px.  All content needs to fit 
 
 ### Tables
 - Tables are typically formed using the "csv" method.  Complex tables are formed using the gridline method (tedious at best, but more flexible - and problematic).
-- The table require the ":class: fix-table" directive, otherwise the table do not appear correctly in HTML.
+- The table require the ":class: table-fix-width" directive, otherwise the table do not appear correctly in HTML.
 
-## Labels and Other
+### Lists
+- Bullet list use a hyphen "-".  Bulleted list are for non-sequential list.
+- Numbered list use a hash mark followed by a period "#.".  The hash mark auto numbers the list.  Numbered lists are for instructions / step.
+
+### Menus, Dialogue Labels and Other
 - Menu paths are shown in bold and levels are separated with -> (dash + greater than sign), eg. **File -> New**.
 - Dialogue box titles are shown in **bold** with matching case.
 - Dialogue box labels are enclosed in quotes "  " with matching case.
