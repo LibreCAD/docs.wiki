@@ -15,7 +15,7 @@
    - https://thomas-cokelaer.info/tutorials/sphinx/rest_syntax.html
 
 ### Types of Documentation
-   - https://www.divio.com/blog/documentation/
+   - https://diataxis.fr/
 
 ### Writing Software Manuals:
    - https://www.sitepoint.com/writing-software-documentation/
